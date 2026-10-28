@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#080a0b" />
+    <meta name="description" content="Matheus Bento, desenvolvedor Full Stack com foco em Python, APIs, integrações e automação. Conheça meus projetos e vamos conversar." />
+    <meta property="og:title" content="Matheus Bento — Desenvolvedor Full Stack" />
+    <meta property="og:description" content="Python, APIs e automação. Software que resolve problemas reais." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://matheus-bento-terminal.zippykoala32.chatgpt.site" />
+    <link rel="canonical" href="https://matheus-bento-terminal.zippykoala32.chatgpt.site/" />
+    <title>Matheus Bento — Desenvolvedor Full Stack</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  </head>
+  <body>
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+    <svg class="icon-definitions" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <symbol id="icon-arrow" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12" /></symbol>
+      <symbol id="icon-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h4"/></symbol>
+      <symbol id="icon-close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+      <symbol id="icon-command" viewBox="0 0 24 24"><path d="M9 7V5a2 2 0 1 0-2 2h10a2 2 0 1 0-2-2v14a2 2 0 1 0 2-2H7a2 2 0 1 0 2 2Z"/></symbol>
+      <symbol id="icon-return" viewBox="0 0 24 24"><path d="M19 5v8H5m5-5-5 5 5 5"/></symbol>
+    </svg>
+
+    <div class="terminal" id="inicio">
+      <header class="terminal-header">
+        <div class="titlebar">
+          <div class="traffic-lights" aria-hidden="true"><i></i><i></i><i></i></div>
+          <p class="window-title">matheus — portfolio — zsh</p>
+          <button class="command-trigger" type="button" aria-label="Abrir menu de comandos" aria-haspopup="dialog" title="Abrir comandos (Ctrl ou ⌘ K)">
+            <svg class="icon" aria-hidden="true"><use href="#icon-command" /></svg><span>K</span>
+          </button>
+        </div>
+        <nav class="navigation" aria-label="Navegação principal">
+          <a class="home-link" href="#inicio" aria-label="Matheus, início">~/matheus<span class="path-cursor" aria-hidden="true">_</span></a>
+          <div class="nav-links"><a href="#sobre">./sobre</a><a href="#projetos">./projetos</a><a href="#contato">./contato</a></div>
+        </nav>
+        <div class="reading-progress" aria-hidden="true"><span></span></div>
+      </header>
+
+      <main id="conteudo" tabindex="-1">
+        <section class="hero" aria-labelledby="hero-title">
+          <p class="greeting">Olá. Que bom ter você por aqui.</p>
+          <p class="prompt hero-prompt"><span>matheus@portfolio</span> ~ % <span class="typed-command">whoami</span></p>
+          <h1 id="hero-title">Matheus.<span class="cursor" aria-hidden="true"></span><span class="sr-only"> Bento, desenvolvedor Full Stack</span></h1>
+          <p class="hero-role">Desenvolvedor Full Stack.<br />Python, APIs e automação.</p>
+          <p class="hero-description">Conecto software, integrações e processos de negócio para transformar tarefas complexas em soluções simples.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projetos">Explorar projetos<svg class="icon" aria-hidden="true"><use href="#icon-return" /></svg></a>
+            <a class="button button-secondary" href="https://www.linkedin.com/in/matheusfbento/" target="_blank" rel="noopener noreferrer">Conversar no LinkedIn<svg class="icon external-icon" aria-hidden="true"><use href="#icon-arrow" /></svg><span class="sr-only"> (abre em nova aba)</span></a>
+          </div>
+        </section>
+
+        <section class="about section" id="sobre" aria-labelledby="about-title">
+          <p class="prompt"><span>~ %</span> cat sobre.md</p>
+          <div class="about-layout">
+            <h2 id="about-title">Prazer,<br />Matheus Bento.</h2>
+            <div class="about-copy">
+              <p>Sou desenvolvedor Full Stack na Reis Advogados, em Bebedouro, SP. Meu foco está em backend, APIs, integrações, mensageria e automações em Python.</p>
+              <p>Minha formação inclui o bacharelado em Sistemas de Informação e pós-graduação em Desenvolvimento de Sistemas e Dispositivos Móveis no IFSP.</p>
+              <ul class="tech-list" aria-label="Principais tecnologias"><li>Python</li><li>FastAPI</li><li>React</li><li>SQL Server</li><li>RabbitMQ</li><li>Docker</li><li>Azure DevOps</li></ul>
+            </div>
+          </div>
+        </section>
+
+        <section class="projects section" id="projetos" aria-labelledby="projects-title">
+          <div class="projects-heading"><p class="prompt"><span>~ %</span> ls ./projetos</p><h2 id="projects-title">Software que resolve problemas reais.</h2></div>
+          <div class="project-list" id="project-list"></div>
+          <noscript><p class="no-script">Conheça os projetos <a href="https://github.com/matheusfell" target="_blank" rel="noopener noreferrer">no meu GitHub</a>.</p></noscript>
+        </section>
+
+        <section class="contact section" id="contato" aria-labelledby="contact-title">
+          <p class="prompt"><span>~ %</span> ./contato</p>
+          <h2 id="contact-title">Vamos criar algo juntos?</h2>
+          <p class="contact-description">Uma ideia, uma pergunta ou uma boa conversa.<br />O próximo comando pode começar por aqui.</p>
+          <div class="contact-links">
+            <div class="email-control"><a href="mailto:bentomatheus48@gmail.com">bentomatheus48@gmail.com</a><button class="copy-email" type="button" aria-label="Copiar endereço de e-mail" title="Copiar e-mail"><svg class="icon" aria-hidden="true"><use href="#icon-copy" /></svg></button></div>
+            <a class="text-link" href="https://github.com/matheusfell" target="_blank" rel="noopener noreferrer">GitHub<svg class="icon" aria-hidden="true"><use href="#icon-arrow" /></svg><span class="sr-only"> (abre em nova aba)</span></a>
+            <a class="text-link" href="https://www.linkedin.com/in/matheusfbento/" target="_blank" rel="noopener noreferrer">LinkedIn<svg class="icon" aria-hidden="true"><use href="#icon-arrow" /></svg><span class="sr-only"> (abre em nova aba)</span></a>
+          </div>
+        </section>
+      </main>
+
+      <footer class="terminal-footer"><a href="#inicio" class="footer-identity"><span class="status-dot" aria-hidden="true"></span>matheus / portfolio</a><p>fim do arquivo. começo da conversa.</p><button class="footer-command command-trigger" type="button" aria-haspopup="dialog">abrir comandos <span aria-hidden="true">⌘ K</span></button></footer>
+    </div>
+
+    <dialog class="command-dialog" aria-labelledby="command-title">
+      <div class="command-dialog-header"><h2 id="command-title">~/navegar</h2><button class="close-dialog" type="button" aria-label="Fechar menu de comandos"><svg class="icon" aria-hidden="true"><use href="#icon-close" /></svg></button></div>
+      <div class="command-search"><span aria-hidden="true">❯</span><label class="sr-only" for="command-search">Buscar comando ou seção</label><input id="command-search" type="text" placeholder="Para onde vamos?" autocomplete="off" spellcheck="false" aria-controls="command-results" /><kbd aria-hidden="true">esc</kbd></div>
+      <ul class="command-results" id="command-results" aria-label="Comandos disponíveis"></ul>
+      <p class="empty-commands" hidden>Nenhum comando encontrado. Tente “projetos” ou “contato”.</p>
+      <div class="command-help"><span>↑ ↓ navegar</span><span>↵ abrir</span></div>
+    </dialog>
+    <div class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

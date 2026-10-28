@@ -1,0 +1,87 @@
+{
+  "name": "Matheus Bento",
+  "role": "Desenvolvedor Full Stack",
+  "location": "Bebedouro, SP",
+  "focus": [
+    "Python",
+    "APIs",
+    "Integrações",
+    "Automação",
+    "Mensageria"
+  ],
+  "company": "Reis Advogados",
+  "headline": "Desenvolvedor Full Stack. Python, APIs e automação.",
+  "intro": "Conecto software, integrações e processos de negócio para transformar tarefas complexas em soluções simples.",
+  "bio": "Sou desenvolvedor Full Stack na Reis Advogados, em Bebedouro, SP. Meu foco está em backend, APIs, integrações, mensageria e automações em Python.",
+  "education": {
+    "degree": "Bacharel em Sistemas de Informação",
+    "postgraduate": "Desenvolvimento de Sistemas e Dispositivos Móveis — IFSP",
+    "postgraduateCompletionStatus": "Não confirmado"
+  },
+  "technologies": [
+    "Python",
+    "FastAPI",
+    "React",
+    "SQL Server",
+    "RabbitMQ",
+    "Docker",
+    "Azure DevOps"
+  ],
+  "contacts": {
+    "email": "bentomatheus48@gmail.com",
+    "github": "https://github.com/matheusfell",
+    "linkedin": "https://www.linkedin.com/in/matheusfbento/"
+  },
+  "projects": [
+    {
+      "name": "Ambush",
+      "slug": "ambush",
+      "description": "Monitoramento de sistemas, histórico de disponibilidade e alertas por e-mail.",
+      "technologies": [
+        "Python",
+        "FastAPI",
+        "React"
+      ],
+      "repository": "https://github.com/matheusfell/Ambush"
+    },
+    {
+      "name": "Poupito",
+      "slug": "poupito",
+      "description": "Do Telegram à planilha: registro de gastos com confirmação em poucos toques.",
+      "technologies": [
+        "Python",
+        "Telegram Bot API",
+        "Google Sheets API"
+      ],
+      "repository": "https://github.com/matheusfell/Poupito"
+    },
+    {
+      "name": "Playlist AI",
+      "slug": "playlist-ai",
+      "description": "Playlists no Spotify a partir de um prompt, com sugestões de uma IA local.",
+      "technologies": [
+        "Node.js",
+        "Express",
+        "Spotify API",
+        "OAuth",
+        "Ollama"
+      ],
+      "repository": "https://github.com/matheusfell/Playlist-AI"
+    },
+    {
+      "name": "Meu Perfume",
+      "slug": "meu-perfume",
+      "description": "Um lugar para organizar a coleção de perfumes, avaliações e lista de desejos.",
+      "technologies": [
+        "React",
+        "Vite",
+        "JavaScript",
+        "Tailwind CSS"
+      ],
+      "repository": "https://github.com/matheusfell/Meu-perfume",
+      "demo": "https://meu-perfume.vercel.app"
+    }
+  ],
+  "paper": "https://app.paper.design/file/01M62E147VPM202A5AGZZC02KB",
+  "researchedAt": "2026-10-28"
+}
