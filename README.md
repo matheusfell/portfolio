@@ -2,6 +2,12 @@
 
 Página única baseada no esboço do Paper, com Vite, JavaScript e CSS. As fontes são locais; não há chamadas externas para carregar a interface.
 
+Site: https://matheusfell.github.io/portfolio-terminal/
+
+## Publicação
+
+O workflow `.github/workflows/deploy.yml` instala as dependências, gera o build e publica no GitHub Pages a cada push na branch `main`. Também pode ser executado manualmente na aba Actions. A configuração do Vite aplica o caminho `/portfolio-terminal/` durante o build no GitHub Actions, preservando o desenvolvimento local na raiz.
+
 ## Desenvolvimento
 
 ```sh
