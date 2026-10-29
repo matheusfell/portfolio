@@ -8,6 +8,7 @@ test('conteúdo real, links e carregamento sem erros', async ({ page }) => {
   await page.goto('/');
   await expect(page.getByRole('heading', { level: 1 })).toContainText('Matheus.');
   await expect(page.locator('.project')).toHaveCount(4);
+  await expect(page.getByRole('region', { name: 'Código no dia a dia.' })).toContainText('Reis Advogados');
   await expect(page.locator('.project-link').first()).toHaveAttribute('href', 'https://github.com/matheusfell/Ambush');
   await expect(page.locator('.project-link').last()).toHaveAttribute('href', 'https://meu-perfume.vercel.app');
   await expect(page.getByRole('link', { name: 'bentomatheus48@gmail.com' })).toHaveAttribute('href', 'mailto:bentomatheus48@gmail.com');
@@ -23,6 +24,12 @@ test('comandos: atalho, filtro, estado vazio, navegação e Escape', async ({ pa
   await expect(input).toBeFocused();
   await input.fill('naoexiste');
   await expect(page.locator('.empty-commands')).toBeVisible();
+  await input.fill('experiência');
+  await input.press('Enter');
+  await expect(dialog).not.toBeVisible();
+  await expect(page).toHaveURL(/#experiencia$/);
+  await expect(page.getByRole('heading', { name: 'Código no dia a dia.' })).toBeFocused();
+  await page.keyboard.press('Control+k');
   await input.fill('projetos');
   await expect(dialog.getByRole('button', { name: /\.\/projetos/ })).toBeVisible();
   await input.press('Enter');

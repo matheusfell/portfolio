@@ -96,6 +96,18 @@ h1 { display: flex; align-items: center; gap: 16px; width: fit-content; font-wei
 .tech-list { display: flex; flex-wrap: wrap; gap: 4px 0; max-width: 510px; margin-top: 24px; font-size: 13px; line-height: 24px; }
 .tech-list li { display: flex; align-items: baseline; white-space: nowrap; }
 .tech-list li:not(:last-child)::after { content: '·'; padding: 0 10px; color: var(--muted); }
+.experience > h2 { font-size: 28px; line-height: 40px; font-weight: 400; letter-spacing: -.03em; margin-bottom: 28px; }
+.experience-entry { display: flex; gap: 64px; padding-top: 28px; border-top: 1px solid var(--border); }
+.experience-company { width: 220px; flex-shrink: 0; }
+.experience-label { color: var(--muted); font-size: 12px; margin-bottom: 8px; }
+.experience-company h3 { font-weight: 400; font-size: 19px; line-height: 28px; }
+.experience-location { margin-top: 8px; color: var(--muted); font-size: 13px; }
+.experience-details { min-width: 0; max-width: 680px; }
+.experience-role { font-size: 18px; line-height: 28px; color: var(--green); }
+.experience-summary { color: var(--muted); font-size: 14px; line-height: 24px; margin-top: 8px; }
+.experience-contributions { display: flex; flex-direction: column; gap: 16px; margin-top: 24px; color: var(--muted); font-size: 14px; line-height: 24px; }
+.experience-contributions li { display: flex; align-items: baseline; gap: 12px; text-wrap: pretty; }
+.experience-contributions li::before { content: '+'; color: var(--green); flex-shrink: 0; }
 .projects { padding-bottom: 0; }
 .projects-heading { padding-bottom: 28px; }
 .projects-heading .prompt { margin-bottom: 12px; }
@@ -176,8 +188,8 @@ body.page-idle .cursor { animation-play-state: paused; }
   .terminal { margin: 40px auto; width: calc(100% - 48px); }
   main { padding-inline: 32px; }
   .navigation { padding-inline: 32px; }
-  .about-layout { gap: 36px; }
-  .about h2 { width: 180px; }
+  .about-layout, .experience-entry { gap: 36px; }
+  .about h2, .experience-company { width: 180px; }
   .project { gap: 18px; }
   .project-stack { width: 120px; font-size: 12px; }
   .project-icon { width: 52px; height: 52px; }
@@ -193,7 +205,7 @@ body.page-idle .cursor { animation-play-state: paused; }
   .command-trigger .icon { width: 12px; height: 12px; }
   .navigation { padding: 8px 20px 4px; flex-direction: column; align-items: flex-start; gap: 0; font-size: 12px; }
   .home-link { min-height: 28px; }
-  .nav-links { width: 100%; justify-content: space-between; gap: 12px; }
+  .nav-links { width: 100%; justify-content: space-between; gap: 6px; }
   .nav-links a { min-height: 44px; }
   main { padding: 28px 20px 0; }
   .hero { padding-bottom: 32px; }
@@ -210,6 +222,14 @@ body.page-idle .cursor { animation-play-state: paused; }
   .about-layout { flex-direction: column; gap: 20px; }
   .about h2 { width: auto; font-size: 22px; line-height: 30px; }
   .about-copy { font-size: 14px; line-height: 24px; }
+  .experience > h2 { font-size: 23px; line-height: 32px; margin-bottom: 24px; }
+  .experience-entry { flex-direction: column; gap: 24px; padding-top: 24px; }
+  .experience-company { width: auto; }
+  .experience-company h3 { font-size: 18px; }
+  .experience-label { margin-bottom: 4px; }
+  .experience-location { margin-top: 4px; font-size: 12px; }
+  .experience-role { font-size: 16px; line-height: 26px; }
+  .experience-contributions { margin-top: 20px; gap: 14px; }
   .tech-list { font-size: 11px; line-height: 22px; margin-top: 20px; }
   .tech-list li:not(:last-child)::after { padding-inline: 7px; }
   .projects { padding-bottom: 0; }

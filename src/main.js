@@ -97,6 +97,7 @@ const emptyMessage = document.querySelector('.empty-commands');
 const commands = [
   { label: './inicio', description: 'Voltar para o começo', href: '#inicio', search: 'inicio home whoami' },
   { label: './sobre', description: 'Um pouco sobre mim', href: '#sobre', search: 'sobre about bio' },
+  { label: './experiencia', description: 'Minha atuação profissional', href: '#experiencia', search: 'experiencia trabalho carreira reis advogados exp' },
   { label: './projetos', description: 'Explorar meus projetos', href: '#projetos', search: 'projetos projects ls' },
   { label: './contato', description: 'Vamos conversar', href: '#contato', search: 'contato contact email' },
   { label: 'open github', description: 'Repositórios públicos · nova aba', href: content.contacts.github, search: 'github codigo repositorios' },
