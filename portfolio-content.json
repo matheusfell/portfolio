@@ -32,6 +32,64 @@
     "github": "https://github.com/matheusfell",
     "linkedin": "https://www.linkedin.com/in/matheusfbento/"
   },
+  "experiences": [
+    {
+      "company": "Reis Advogados",
+      "role": "Desenvolvedor Full Stack",
+      "employmentType": "Tempo integral",
+      "startDate": "2025-10",
+      "endDate": null,
+      "location": "Bebedouro, São Paulo, Brasil",
+      "workMode": "Híbrido",
+      "summary": "Desenvolvimento e manutenção de soluções tecnológicas para o setor jurídico, com foco em automação de processos, integração de sistemas e otimização operacional.",
+      "contributions": [
+        "Solução construída do zero para consulta de andamentos e coleta de documentos judiciais em ESAJ, EPROC, PJe, PROJUDI e JPe, em cinco estados, com filtros por palavras-chave e autenticação por certificado digital.",
+        "Desenvolvimento e manutenção de robôs, crawlers, APIs, serviços backend em Python, interfaces web e ferramentas internas.",
+        "API REST com FastAPI e Pydantic e processamento assíncrono com SQL Server, incluindo prevenção de duplicidades, controle de concorrência, recuperação de tarefas e tratamento de falhas.",
+        "Análise técnica, manutenção evolutiva e corretiva, integração por APIs e RabbitMQ, Docker, Git e pipelines de CI/CD no Azure DevOps.",
+        "Testes automatizados, rastreabilidade e uso de IA com revisão e validação técnica das entregas."
+      ],
+      "technologies": [
+        "Python",
+        "FastAPI",
+        "Pydantic",
+        "SQL Server",
+        "RabbitMQ",
+        "Requests",
+        "Docker",
+        "Git",
+        "Azure DevOps",
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Bootstrap"
+      ]
+    },
+    {
+      "company": "Zixbe",
+      "role": "Analista de Desenvolvimento II",
+      "employmentType": "Tempo integral",
+      "startDate": "2023-06",
+      "endDate": "2025-10",
+      "location": "São Paulo, Brasil",
+      "workMode": "Remoto",
+      "summary": "Desenvolvimento e manutenção de soluções na plataforma Lecom BPM, com foco em automação e otimização de processos de negócio.",
+      "contributions": [
+        "Desenvolvimento de funcionalidades utilizando JavaScript dentro da plataforma Lecom.",
+        "Criação e manutenção de consultas SQL para integrações e análises de dados.",
+        "Automatização de tarefas com RPA utilizando Roberty.",
+        "Mapeamento e melhoria contínua de processos operacionais.",
+        "Suporte técnico e evolução de fluxos já implantados."
+      ],
+      "technologies": [
+        "Lecom BPM",
+        "JavaScript",
+        "SQL",
+        "RPA",
+        "Roberty"
+      ]
+    }
+  ],
   "projects": [
     {
       "name": "Ambush",

@@ -9,6 +9,10 @@ test('conteúdo real, links e carregamento sem erros', async ({ page }) => {
   await expect(page.getByRole('heading', { level: 1 })).toContainText('Matheus.');
   await expect(page.locator('.project')).toHaveCount(4);
   await expect(page.getByRole('region', { name: 'Código no dia a dia.' })).toContainText('Reis Advogados');
+  await expect(page.getByRole('article', { name: 'Zixbe' })).toContainText('Analista de Desenvolvimento II');
+  await expect(page.getByRole('article', { name: 'Zixbe' })).toContainText('Roberty');
+  await expect(page.getByRole('article', { name: 'Reis Advogados' })).toContainText('cinco estados');
+  await expect(page.getByRole('article', { name: 'Reis Advogados' }).locator('time')).toHaveAttribute('datetime', '2025-10');
   await expect(page.locator('.project-link').first()).toHaveAttribute('href', 'https://github.com/matheusfell/Ambush');
   await expect(page.locator('.project-link').last()).toHaveAttribute('href', 'https://meu-perfume.vercel.app');
   await expect(page.getByRole('link', { name: 'bentomatheus48@gmail.com' })).toHaveAttribute('href', 'mailto:bentomatheus48@gmail.com');

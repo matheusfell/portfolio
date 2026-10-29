@@ -98,10 +98,14 @@ h1 { display: flex; align-items: center; gap: 16px; width: fit-content; font-wei
 .tech-list li:not(:last-child)::after { content: '·'; padding: 0 10px; color: var(--muted); }
 .experience > h2 { font-size: 28px; line-height: 40px; font-weight: 400; letter-spacing: -.03em; margin-bottom: 28px; }
 .experience-entry { display: flex; gap: 64px; padding-top: 28px; border-top: 1px solid var(--border); }
+.experience-entry + .experience-entry { margin-top: 36px; }
 .experience-company { width: 220px; flex-shrink: 0; }
 .experience-label { color: var(--muted); font-size: 12px; margin-bottom: 8px; }
 .experience-company h3 { font-weight: 400; font-size: 19px; line-height: 28px; }
 .experience-location { margin-top: 8px; color: var(--muted); font-size: 13px; }
+.experience-period { margin-top: 12px; color: var(--muted); font-size: 12px; line-height: 22px; }
+.experience-employment { color: var(--muted); font-size: 12px; line-height: 22px; margin-top: 4px; }
+.experience-tech { max-width: 100%; color: var(--muted); }
 .experience-details { min-width: 0; max-width: 680px; }
 .experience-role { font-size: 18px; line-height: 28px; color: var(--green); }
 .experience-summary { color: var(--muted); font-size: 14px; line-height: 24px; margin-top: 8px; }
@@ -224,6 +228,7 @@ body.page-idle .cursor { animation-play-state: paused; }
   .about-copy { font-size: 14px; line-height: 24px; }
   .experience > h2 { font-size: 23px; line-height: 32px; margin-bottom: 24px; }
   .experience-entry { flex-direction: column; gap: 24px; padding-top: 24px; }
+  .experience-entry + .experience-entry { margin-top: 28px; }
   .experience-company { width: auto; }
   .experience-company h3 { font-size: 18px; }
   .experience-label { margin-bottom: 4px; }
