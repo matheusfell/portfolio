@@ -2,11 +2,11 @@
 
 Portfólio em Vite, JavaScript e CSS, com tipografia editorial e gravuras neorrenascentistas em ultramarino. As fontes e imagens são servidas localmente.
 
-Site: https://matheusfell.github.io/portfolio-terminal/
+Site: https://matheusfell.github.io/portfolio-novo/
 
 ## Publicação
 
-O workflow `.github/workflows/deploy.yml` instala as dependências, gera o build e publica no GitHub Pages a cada push na branch `main`. Também pode ser executado manualmente na aba Actions. A configuração do Vite aplica o caminho `/portfolio-terminal/` durante o build no GitHub Actions, preservando o desenvolvimento local na raiz.
+O workflow `.github/workflows/deploy.yml` instala as dependências, gera o build e publica no GitHub Pages a cada push na branch `main`. Também pode ser executado manualmente na aba Actions. O workflow usa o caminho informado pelo GitHub Pages no build. O desenvolvimento local roda na raiz.
 
 ## Desenvolvimento
 
