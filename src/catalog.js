@@ -15,8 +15,8 @@ const stack = {
   Backend: 'Python / FastAPI / Pydantic / Node.js / Express',
   Frontend: 'React / JavaScript / HTML / CSS / Vite / Tailwind CSS / Bootstrap',
   'Bancos de dados': 'SQL Server / SQL',
-  Infraestrutura: 'Docker / Git / Azure DevOps',
-  Automação: 'Requests / Roberty / Lecom BPM',
+  Infraestrutura: 'Docker / Kubernetes / Git / Azure DevOps',
+  Automação: 'Python / Selenium / Playwright / Requests / Roberty / Lecom BPM',
   Mensageria: 'RabbitMQ',
   'Inteligência artificial': 'Cursor / Codex / Claude Code / Ollama',
 };
