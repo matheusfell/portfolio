@@ -1,17 +1,19 @@
 # Matheus Bento — Portfólio
 
-Portfólio em Vite, JavaScript e CSS, com tipografia editorial e gravuras neorrenascentistas em ultramarino. As fontes e imagens são servidas localmente.
+Portfólio profissional de Matheus Bento, desenvolvedor Full Stack com foco em Python, APIs, integração de sistemas e automação. O site reúne experiência profissional, tecnologias e quatro estudos de caso: Ambush, Poupito, Playlist AI e Meu Perfume.
 
-Site: https://matheusfell.github.io/portfolio-novo/
+A interface usa Vite, JavaScript e CSS, com tipografia editorial e gravuras neorrenascentistas em ultramarino. As fontes e imagens são servidas localmente.
+
+[Acessar o portfólio](https://matheusfell.github.io/portfolio/)
 
 ## Publicação
 
-O workflow `.github/workflows/deploy.yml` instala as dependências, gera o build e publica no GitHub Pages a cada push na branch `main`. Também pode ser executado manualmente na aba Actions. O workflow usa o caminho informado pelo GitHub Pages no build. O desenvolvimento local roda na raiz.
+O workflow `.github/workflows/deploy.yml` instala as dependências, gera o build e publica no GitHub Pages a cada push na branch `main`. Também pode ser executado manualmente na aba Actions. O workflow usa o caminho e o endereço informados pelo GitHub Pages para gerar as URLs dos arquivos e dos metadados. O desenvolvimento local roda na raiz.
 
 ## Desenvolvimento
 
 ```sh
-npm install
+npm ci
 npm run dev
 ```
 

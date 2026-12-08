@@ -36,6 +36,7 @@ jobs:
       - name: Gerar site
         env:
           PAGES_BASE_PATH: ${{ steps.pages.outputs.base_path }}
+          VITE_PAGES_URL: ${{ steps.pages.outputs.base_url }}
         run: npm run build
       - name: Enviar arquivos do site
         uses: actions/upload-pages-artifact@v4
