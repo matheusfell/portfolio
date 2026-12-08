@@ -1,28 +1,9 @@
 import './styles.css';
 import content from '../portfolio-content.json';
 
-const svg = (paths) => `<svg class="icon" aria-hidden="true" viewBox="0 0 24 24">${paths}</svg>`;
-const projectIcons = {
-  ambush: svg('<rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8m-4-4v4M6 11h3l2-4 3 7 2-3h2"/>'),
-  poupito: svg('<path d="M21 11a8 8 0 0 1-8 8H6l-4 3 1.5-6A8 8 0 1 1 21 11Z"/><path d="M8 9h8m-8 4h5"/>'),
-  'playlist-ai': svg('<path d="M9 18V5l12-2v13M9 9l12-2"/><ellipse cx="6" cy="18" rx="3" ry="3"/><ellipse cx="18" cy="16" rx="3" ry="3"/>'),
-  'meu-perfume': svg('<rect x="5" y="9" width="14" height="12" rx="2"/><path d="M9 9V5h6v4M10 2h4M9 14h6"/>'),
-};
-const stacks = {
-  ambush: 'Python · FastAPI', poupito: 'Python · Sheets',
-  'playlist-ai': 'Node.js · Ollama', 'meu-perfume': 'React · Vite',
-};
+import { renderCatalog } from './catalog.js';
 
-// Content is local, verified portfolio data; no remote content is evaluated.
-for (const project of content.projects) {
-  const article = document.createElement('article');
-  article.className = 'project';
-  const destination = project.demo || project.repository;
-  article.innerHTML = `<div class="project-icon" aria-hidden="true">${projectIcons[project.slug]}</div>
-    <div class="project-copy"><h3><a class="project-link" href="${destination}" target="_blank" rel="noopener noreferrer">${project.slug}/<span class="sr-only"> — ${project.demo ? 'ver aplicação' : 'ver repositório'} (abre em nova aba)</span></a></h3><p>${project.description}</p></div>
-    <p class="project-stack">${stacks[project.slug]}</p><svg class="icon project-arrow" aria-hidden="true"><use href="#icon-arrow" /></svg>`;
-  document.querySelector('#project-list').append(article);
-}
+renderCatalog();
 
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 if (!reducedMotion.matches && 'IntersectionObserver' in window) {
@@ -33,17 +14,20 @@ if (!reducedMotion.matches && 'IntersectionObserver' in window) {
       revealObserver.unobserve(entry.target);
     }
   }, { rootMargin: '0px 0px 100px 0px', threshold: 0.02 });
-  document.querySelectorAll('.section').forEach((section) => revealObserver.observe(section));
+  document.querySelectorAll('.section > h2, .section > .about-layout, .section > .expertise-grid, .section > .experience-entry, .project, .contact-layout').forEach((section) => revealObserver.observe(section));
   document.documentElement.classList.add('motion-ready');
 }
 
 const navigationLinks = [...document.querySelectorAll('.nav-links a')];
 const sections = [...document.querySelectorAll('main > section[id]')];
+sections.push(document.querySelector('#contato'));
+const heroArt = document.querySelector('.hero-art');
 const progressBar = document.querySelector('.reading-progress span');
 let scrollQueued = false;
 function updateScrollState() {
   const scrollable = document.documentElement.scrollHeight - window.innerHeight;
   progressBar.style.transform = `scaleX(${scrollable > 0 ? Math.min(1, window.scrollY / scrollable) : 0})`;
+  heroArt.style.setProperty('--drift', reducedMotion.matches ? '0px' : Math.min(window.scrollY * .045, 18) + 'px');
   const checkpoint = window.innerHeight * .4;
   let current = null;
   for (const section of sections) {
@@ -63,7 +47,7 @@ window.addEventListener('scroll', () => {
 }, { passive: true });
 window.addEventListener('resize', updateScrollState, { passive: true });
 updateScrollState();
-document.addEventListener('visibilitychange', () => document.body.classList.toggle('page-idle', document.hidden));
+reducedMotion.addEventListener('change', updateScrollState);
 
 const toast = document.querySelector('.toast');
 let toastTimer;
@@ -73,6 +57,7 @@ function notify(message) {
   toast.classList.add('is-visible');
   toastTimer = setTimeout(() => toast.classList.remove('is-visible'), 3200);
 }
+let copyTimer;
 const copyButton = document.querySelector('.copy-email');
 copyButton.addEventListener('click', async () => {
   copyButton.disabled = true;
@@ -81,7 +66,8 @@ copyButton.addEventListener('click', async () => {
     copyButton.classList.add('copied');
     copyButton.setAttribute('aria-label', 'E-mail copiado');
     notify('E-mail copiado. Vamos conversar!');
-    setTimeout(() => {
+    clearTimeout(copyTimer);
+    copyTimer = setTimeout(() => {
       copyButton.classList.remove('copied');
       copyButton.setAttribute('aria-label', 'Copiar endereço de e-mail');
     }, 3200);
@@ -99,6 +85,8 @@ const commands = [
   { label: './sobre', description: 'Um pouco sobre mim', href: '#sobre', search: 'sobre about bio' },
   { label: './experiencia', description: 'Reis Advogados e Zixbe', href: '#experiencia', search: 'experiencia trabalho carreira reis advogados zixbe lecom exp' },
   { label: './projetos', description: 'Explorar meus projetos', href: '#projetos', search: 'projetos projects ls' },
+  { label: './especialidades', description: 'Áreas de atuação', href: '#especialidades', search: 'especialidades expertise' },
+  { label: './stack', description: 'Ferramentas de trabalho', href: '#stack', search: 'stack tecnologias ferramentas' },
   { label: './contato', description: 'Vamos conversar', href: '#contato', search: 'contato contact email' },
   { label: 'open github', description: 'Repositórios públicos · nova aba', href: content.contacts.github, search: 'github codigo repositorios' },
   { label: 'open linkedin', description: 'Meu perfil profissional · nova aba', href: content.contacts.linkedin, search: 'linkedin carreira perfil' },

@@ -6,7 +6,7 @@ test('conteúdo real, links e carregamento sem erros', async ({ page }) => {
   const errors = [];
   page.on('pageerror', (error) => errors.push(error.message));
   await page.goto('/');
-  await expect(page.getByRole('heading', { level: 1 })).toContainText('Matheus.');
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Ordem a partir da complexidade.');
   await expect(page.locator('.project')).toHaveCount(4);
   await expect(page.getByRole('region', { name: 'Código no dia a dia.' })).toContainText('Reis Advogados');
   await expect(page.getByRole('article', { name: 'Zixbe' })).toContainText('Analista de Desenvolvimento II');
@@ -39,7 +39,7 @@ test('comandos: atalho, filtro, estado vazio, navegação e Escape', async ({ pa
   await input.press('Enter');
   await expect(dialog).not.toBeVisible();
   await expect(page).toHaveURL(/#projetos$/);
-  await expect(page.getByRole('heading', { name: 'Software que resolve problemas reais.' })).toBeFocused();
+  await expect(page.getByRole('heading', { name: 'Projetos selecionados.' })).toBeFocused();
   const opener = page.getByRole('button', { name: 'Abrir menu de comandos', exact: true });
   await opener.click();
   await page.keyboard.press('Escape');
@@ -59,12 +59,12 @@ test('copiar e-mail confirma sucesso e erro sem quebrar a página', async ({ pag
   await expect(page.locator('.copy-email')).toBeEnabled();
 });
 
-test('cursor animado, navegação e respeito ao movimento reduzido', async ({ page }) => {
+test('gravura animada, navegação e respeito ao movimento reduzido', async ({ page }) => {
   await page.goto('/');
-  await expect(page.locator('.cursor')).toHaveCSS('animation-name', 'cursor-blink');
+  await expect(page.locator('.plate-ring')).toHaveCSS('animation-name', 'orbit');
   await page.emulateMedia({ reducedMotion: 'reduce' });
-  await expect(page.locator('.cursor')).toHaveCSS('animation-name', 'none');
-  await expect(page.locator('.cursor')).toHaveCSS('opacity', '1');
+  await expect(page.locator('.plate-ring')).toHaveCSS('animation-name', 'none');
+  await expect(page.locator('.hero-art')).toHaveCSS('transform', 'none');
   await page.locator('.nav-links a[href="#contato"]').click();
   await expect(page.locator('.nav-links a[href="#contato"]')).toHaveAttribute('aria-current', 'location');
   await expect(page.locator('#contato')).toHaveCSS('opacity', '1');
@@ -78,9 +78,17 @@ test('layout responsivo, foco e contraste em desktop e celular', async ({ page }
     await page.goto('/');
     await page.evaluate(() => document.fonts.ready);
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
-    await expect(page.locator('.cursor')).toBeVisible();
+    await expect(page.locator('.hero-art')).toBeVisible();
+    expect(await page.locator('.hero-art').evaluate((img) => img.complete && img.naturalWidth > 0)).toBe(true);
+    await expect(page.locator('.expertise-entry')).toHaveCount(5);
     const violations = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21aa']).analyze();
     expect(violations.violations).toEqual([]);
-    if (width === 1440 || width === 390) await page.screenshot({ path: `artifacts/${width === 1440 ? 'desktop' : 'mobile'}.png`, fullPage: true });
+    if (width === 1440 || width === 390) {
+      await page.locator('img[loading="lazy"]').evaluateAll((images) => Promise.all(images.map((image) => {
+        image.loading = 'eager';
+        return image.decode();
+      })));
+      await page.screenshot({ path: `artifacts/${width === 1440 ? 'desktop' : 'mobile'}.png`, fullPage: true });
+    }
   }
 });

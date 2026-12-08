@@ -1,6 +1,6 @@
-# Matheus Bento — Portfolio Terminal
+# Matheus Bento — Portfólio
 
-Página única baseada no esboço do Paper, com Vite, JavaScript e CSS. As fontes são locais; não há chamadas externas para carregar a interface.
+Portfólio em Vite, JavaScript e CSS, com tipografia editorial e gravuras neorrenascentistas em ultramarino. As fontes e imagens são servidas localmente.
 
 Site: https://matheusfell.github.io/portfolio-terminal/
 
@@ -15,7 +15,7 @@ npm install
 npm run dev
 ```
 
-Acesse a URL exibida pelo Vite. O conteúdo dos projetos e seus destinos ficam em `portfolio-content.json`. Os textos editoriais ficam em `index.html`; estilos e interações, em `src/`.
+Acesse a URL exibida pelo Vite. O conteúdo dos projetos e seus destinos ficam em `portfolio-content.json`. Os textos editoriais ficam em `index.html`. As especialidades, a stack e os estudos de caso ficam em `src/catalog.js`. As imagens WebP ficam em `public/art/`.
 
 ## Verificação e produção
 
@@ -29,11 +29,13 @@ Os testes usam Microsoft Edge instalado no Windows, via Playwright. Para outro a
 
 ## Interações
 
-- Cursor em bloco com animação discreta e pausa quando a aba fica em segundo plano.
-- Entrada do terminal e do comando `whoami`, revelação das seções e realce dos projetos.
+- Entrada da gravura principal por máscara, órbita animada e parallax discreto.
+- Revelação suave de conteúdo na rolagem e transição de cor nas gravuras.
 - Navegação por âncoras, seção ativa e indicador de leitura.
 - Menu de comandos via botão ou `Ctrl/⌘ K`, com busca, setas, Enter e Escape.
 - Links reais para projetos e contatos, e botão de cópia do e-mail com confirmação e tratamento de falha.
 - Preferência `prefers-reduced-motion` respeitada, inclusive na rolagem.
 
-Design de referência: https://app.paper.design/file/01M62E147VPM202A5AGZZC02KB
+Referência visual do redesign: https://hermesagent.com/
+
+Esboço do portfólio original: https://app.paper.design/file/01M62E147VPM202A5AGZZC02KB
