@@ -18,7 +18,7 @@ const stack = {
   Infraestrutura: 'Docker / Git / Azure DevOps',
   Automação: 'Requests / Roberty / Lecom BPM',
   Mensageria: 'RabbitMQ',
-  'Inteligência artificial': 'Ollama',
+  'Inteligência artificial': 'Cursor / Codex / Claude Code / Ollama',
 };
 
 const caseStudies = {
