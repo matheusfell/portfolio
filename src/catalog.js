@@ -7,7 +7,13 @@ const expertise = [
   { image: 'atlas', figure: 'Atlas', title: 'Backend', text: 'APIs e serviços Python para aplicações web e ferramentas internas.', tools: 'Python / FastAPI / Pydantic' },
   { image: 'hermes', figure: 'Hermes', title: 'Integrações', text: 'Conexão de aplicações e serviços por APIs, consultas SQL e mensageria.', tools: 'REST / Requests / RabbitMQ' },
   { image: 'prometheus', figure: 'Prometeu', title: 'Inteligência artificial', text: 'Integração de modelos locais em aplicações, como a geração de playlists por prompt.', tools: 'Ollama / Node.js / Express' },
-  { image: 'hephaestus', figure: 'Hefesto', title: 'Automações', text: 'Robôs, crawlers e fluxos RPA para processos jurídicos e operacionais.', tools: 'Python / Roberty / Lecom BPM' },
+  {
+    image: 'hephaestus',
+    figure: 'Hefesto',
+    title: 'Automações',
+    text: 'Desenvolvo robôs, crawlers e fluxos RPA para processos jurídicos e operacionais. Uso o Burp Suite no dia a dia para capturar e analisar requisições HTTP e transformar esses fluxos em automações com Python e Requests.',
+    tools: 'Python / Requests / Burp Suite / Roberty / Lecom BPM',
+  },
   { image: 'daedalus', figure: 'Dédalo', title: 'Arquitetura de sistemas', text: 'Processamento assíncrono com controle de concorrência, recuperação de tarefas e tratamento de falhas.', tools: 'SQL Server / RabbitMQ / Docker' },
 ];
 
@@ -16,7 +22,7 @@ const stack = {
   Frontend: 'React / JavaScript / HTML / CSS / Vite / Tailwind CSS / Bootstrap',
   'Bancos de dados': 'SQL Server / SQL',
   Infraestrutura: 'Docker / Kubernetes / Git / Azure DevOps',
-  Automação: 'Python / Selenium / Playwright / Requests / Roberty / Lecom BPM',
+  Automação: 'Python / Selenium / Playwright / Requests / Burp Suite / Roberty / Lecom BPM',
   Mensageria: 'RabbitMQ',
   'Inteligência artificial': 'Cursor / Codex / Claude Code / Ollama',
 };
